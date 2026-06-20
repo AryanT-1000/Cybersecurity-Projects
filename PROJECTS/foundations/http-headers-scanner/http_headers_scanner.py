@@ -219,6 +219,49 @@ RULES: list[HeaderRule] = [
             "camera=(), microphone=(), geolocation=()"
         ),
     ),
+    #############################################################
+    # Added Header Rules Test 
+    ##############################################################
+    HeaderRule(
+        header = "Cache-Control",
+        severity = "low",
+        description = (
+            "Controls how long the browser should cache the response"
+        ),
+        recommendation = (
+            "Add: Cache-Control: no-cache, no-store, must-revalidate"
+        ),
+    ),
+    HeaderRule(
+        header = "X-XSS-Protection",
+        severity = "low",
+        description = (
+            "Enables the browser's XSS filter"
+        ),
+        recommendation = (
+            "Add: X-XSS-Protection: 1; mode=block"
+        ),
+    ),
+    HeaderRule(
+        header = "Cross-Origin-Resource-Policy",
+        severity = "low",
+        description = (
+            "Controls which origins can load the resource"
+        ),
+        recommendation = (
+            "Add: Cross-Origin-Resource-Policy: same-origin"
+        ),
+    ),
+    HeaderRule(
+        header = "Cross-Origin-Opener-Policy",
+        severity = "low",
+        description = (
+            "Controls which origins can open the resource in a new window"
+        ),
+        recommendation = (
+            "Add: Cross-Origin-Opener-Policy: same-origin"
+        ),
+    )
 ]
 
 
